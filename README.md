@@ -2,13 +2,7 @@
 
 A comprehensive library management system built with PyQt6 and MySQL following the **Model-View-Controller (MVC)** architectural pattern.
 
-## 🎉 Recent Update: MVC Architecture
-
-**LibTracker has been refactored to follow MVC architecture!** See [MVC_REFACTORING_SUMMARY.md](MVC_REFACTORING_SUMMARY.md) for details.
-
-## Project Structure (MVC)
-
-### 📁 models/ - Data Layer
+###  models/ - Data Layer
 Database operations and data management:
 - `auth_model.py` - Authentication operations
 - `book_model.py` - Book management (CRUD operations)
@@ -17,7 +11,7 @@ Database operations and data management:
 - `user_model.py` - System user management
 - `base_model.py` - Base class for all models
 
-### 📁 views/ - Presentation Layer
+###  views/ - Presentation Layer
 UI components and user interfaces:
 - `login_view.py` - Login page interface
 - `admin_view.py` - Administrator window
@@ -28,7 +22,7 @@ UI components and user interfaces:
 - `reports_view.py` - Reports and analytics UI
 - `user_management_view.py` - User management UI
 
-### 📁 controllers/ - Business Logic Layer
+###  controllers/ - Business Logic Layer
 Application logic and coordination:
 - `auth_controller.py` - Authentication logic
 - `book_controller.py` - Book management logic
@@ -38,7 +32,7 @@ Application logic and coordination:
 - `dashboard_controller.py` - Dashboard coordination
 - `base_controller.py` - Base class for all controllers
 
-### 📁 config/ - Configuration
+###  config/ - Configuration
 Application settings and configuration:
 - `settings.py` - Application settings and constants
 - `database.py` - Database connection management
@@ -59,25 +53,25 @@ Application settings and configuration:
 
 ### Supporting Directories
 
-**📁 docs/** - Documentation files
+** docs/** - Documentation files
 - `MVC_ARCHITECTURE.md` - Complete MVC architecture guide
 - `MVC_QUICK_REFERENCE.md` - Quick reference for MVC patterns
 - `MVC_VISUAL_GUIDE.md` - Visual diagrams and explanations
 - Project documentation, design documents, and summaries
 
-**📁 dev_tools/** - Development tools and utilities
+** dev_tools/** - Development tools and utilities
 - `setup_scripts/` - Database initialization and setup scripts
 - `tests/` - Test files and debugging utilities
 - `backup_files/` - Backup copies of modified files
 - `database_fixes/` - Database repair and migration scripts
 
-**📁 admin/** - Admin-specific files and configurations
+** admin/** - Admin-specific files and configurations
 
-**📁 icon/** - Application icons and image assets
+** icon/** - Application icons and image assets
 
-**📁 __pycache__/** - Python compiled bytecode (auto-generated)
+** __pycache__/** - Python compiled bytecode (auto-generated)
 
-**📁 .venv/** & **📁 .venv1/** - Virtual environments (not tracked in git)
+** .venv/** & ** .venv1/** - Virtual environments (not tracked in git)
 
 ## Quick Start
 
@@ -116,13 +110,13 @@ The **Reports** module includes four tabs:
 
 ## Key Features
 
-- 📚 Book inventory management
-- 👥 User and member management
-- 📊 Reports and analytics
-- 🔍 Advanced search functionality
-- 📈 Dashboard with real-time statistics
-- 🔐 Secure authentication system
-- 📋 Borrowing and loan tracking
+-  Book inventory management
+-  User and member management
+-  Reports and analytics
+-  Advanced search functionality
+-  Dashboard with real-time statistics
+-  Secure authentication system
+-  Borrowing and loan tracking
 
 ## Development
 
